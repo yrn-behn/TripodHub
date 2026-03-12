@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tripod Hub — Motion-sensitive Tripod</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="brand">Tripod Hub</div>
+            <button id="menuToggle" class="menu-toggle" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav" id="siteNav">
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="kicker">New — smart tracking</p>
+                    <h1>Move freely — our tripod <span class="accent">follows your motion</span></h1>
+                    <p class="lead">Smart, motion-sensitive tripod that tracks and follows you smoothly. Perfect for creators, presenters and live streaming.</p>
+                    <div class="cta-row">
+                        <div class="price">Ksh 4,500</div>
+                        <button id="buyBtn" class="btn primary">Buy Now</button>
+                    </div>
+                    <p class="note">Deliveries countrywide • Quick shipping across Kenya</p>
+                </div>
+
+                <div class="hero-demo">
+                    <div class="hero-visual" aria-hidden="true">
+                        <!-- Decorative SVG: stylized camera on tripod -->
+                        <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                            <defs>
+                                <linearGradient id="g1" x1="0" x2="1">
+                                    <stop offset="0" stop-color="#6c63ff" stop-opacity="0.95"/>
+                                    <stop offset="1" stop-color="#4f46e5" stop-opacity="0.95"/>
+                                </linearGradient>
+                            </defs>
+                            <rect x="0" y="0" width="320" height="180" rx="12" fill="url(#g1)" opacity="0.12"/>
+                            <g transform="translate(40,28) scale(0.9)">
+                                <rect x="110" y="10" width="100" height="60" rx="8" fill="#0b1320" opacity="0.7"/>
+                                <circle cx="160" cy="40" r="12" fill="#ff6b6b"/>
+                                <rect x="154" y="72" width="12" height="48" rx="2" fill="#94a3b8"/>
+                                <path d="M40 120 L120 40 L200 120" stroke="#94a3b8" stroke-width="6" fill="none" stroke-linecap="round"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="demo-stage" id="demoStage" aria-hidden="true">
+                        <div class="target" id="target"></div>
+                        <div class="tripod" id="tripod"></div>
+                    </div>
+                    <p class="demo-label">Live-tracking demo (move your cursor)</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features container">
+            <h2>Why Tripod Hub</h2>
+            <ul class="features-list">
+                <li><strong>Auto-tracking:</strong> Follows your motion smoothly up to 360°.</li>
+                <li><strong>Easy setup:</strong> Plug-and-play with camera or phone mounts.</li>
+                <li><strong>Long battery life:</strong> All-day shooting on a single charge.</li>
+            </ul>
+        </section>
+
+        <section id="pricing" class="container pricing">
+            <h2>Pricing</h2>
+            <p>One tripod — <strong>Ksh 4,500</strong>.</p>
+            <p>Buy multiple and message us for bulk discounts.</p>
+        </section>
+
+        <section id="contact" class="container contact">
+            <h2>Order / Contact</h2>
+            <form id="orderForm" class="order-form">
+                <label>Name<input type="text" name="name" id="name" required></label>
+                <label>Phone<input type="tel" name="phone" id="phone" required placeholder="e.g., 07XXXXXXXX"></label>
+                <label>Location<input type="text" name="location" id="location" required placeholder="County or town"></label>
+                <label>Message<textarea name="message" id="message" rows="4" placeholder="Any special instructions"></textarea></label>
+                <div class="form-actions">
+                   <button type="submit" class="btn primary">Send Order</button>
+                </div>
+            </form>
+            <p class="small">Or email orders@tripodhub.example</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">© Tripod Hub — Deliveries countrywide • Ksh 4,500</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
